@@ -1,0 +1,10 @@
+{
+ "nama": "Film Dokumenter",
+ "kurva": [[0, 4], [10, 11], [25, 24], [50, 51], [75, 77], [90, 90], [100, 95.5]],
+ "dasar": {"Highlights2012": -22, "Contrast2012": 8},
+ "hsl": {"Orange": [0, -8, 0], "Yellow": [-6, -35, 0], "Green": [8, -50, -6], "Aqua": [0, -40, 0], "Blue": [-6, -42, 0]},
+ "split": {"bayangan": [185, 6], "terang": [48, 4]},
+ "grain": 12,
+ "lindungi_kulit": 0.7,
+ "cocok": "event, perjalanan, video siang"
+}

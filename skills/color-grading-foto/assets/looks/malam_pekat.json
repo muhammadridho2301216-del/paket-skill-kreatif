@@ -1,0 +1,11 @@
+{
+ "nama": "Malam Pekat",
+ "kurva": [[0, 0], [4, 1], [10, 5.2], [20, 16.5], [35, 34], [55, 56], [75, 77.5], [90, 91.5], [100, 98.5]],
+ "dasar": {"Highlights2012": -10},
+ "hsl": {"Yellow": [-8, -22, -5], "Green": [-30, -50, -20], "Aqua": [0, -65, 0], "Blue": [0, -65, -15]},
+ "split": {"bayangan": [38, 6], "terang": [42, 6]},
+ "vignette": -22,
+ "grain": 10,
+ "lindungi_kulit": 0.8,
+ "cocok": "foto malam, lampu jalan"
+}

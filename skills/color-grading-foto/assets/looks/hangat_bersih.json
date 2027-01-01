@@ -1,0 +1,10 @@
+{
+ "nama": "Hangat Bersih",
+ "kurva": [[0, 1.5], [6, 5.5], [18, 17], [35, 37], [50, 53.5], [65, 68.5], [80, 82.5], [92, 92.5], [100, 97.5]],
+ "dasar": {"Highlights2012": -18, "Shadows2012": 6},
+ "hsl": {"Green": [0, -30, 0], "Aqua": [0, -28, 0], "Blue": [0, -55, 0], "Purple": [0, -30, 0]},
+ "split": {"bayangan": [40, 9], "terang": [45, 3]},
+ "vignette": -14,
+ "lindungi_kulit": 0.75,
+ "cocok": "akad, keluarga, indoor baju putih"
+}

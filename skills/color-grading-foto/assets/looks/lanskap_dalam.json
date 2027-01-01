@@ -1,0 +1,10 @@
+{
+ "nama": "Lanskap Dalam",
+ "kurva": [[0, 0.5], [10, 8], [25, 22], [50, 50], [75, 77], [90, 90.5], [100, 97.5]],
+ "dasar": {"Highlights2012": -45, "Shadows2012": 22, "Clarity2012": 8, "Dehaze": 6},
+ "hsl": {"Yellow": [-4, 6, 0], "Green": [-12, -18, -8], "Aqua": [-4, -8, -4], "Blue": [-3, 4, -12]},
+ "split": {"bayangan": [215, 4], "terang": [42, 5]},
+ "vignette": -10,
+ "lindungi_kulit": 0.6,
+ "cocok": "alam, gunung, laut, drone"
+}

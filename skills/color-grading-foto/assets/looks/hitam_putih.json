@@ -1,0 +1,11 @@
+{
+ "nama": "Hitam Putih",
+ "monokrom": true,
+ "kurva": [[0, 1], [10, 7], [25, 21], [50, 51], [75, 79], [90, 92.5], [100, 98.5]],
+ "dasar": {"Highlights2012": -15, "Clarity2012": 8},
+ "hsl": {"Red": [0, -100, 0], "Orange": [0, -100, 8], "Yellow": [0, -100, 6], "Green": [0, -100, -12], "Aqua": [0, -100, -15], "Blue": [0, -100, -25], "Purple": [0, -100, -10], "Magenta": [0, -100, 0]},
+ "split": {"bayangan": [0, 0], "terang": [0, 0]},
+ "grain": 14,
+ "lindungi_kulit": 0,
+ "cocok": "potret, street, dokumenter, arsitektur"
+}

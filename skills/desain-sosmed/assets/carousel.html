@@ -1,0 +1,17 @@
+<!doctype html><html lang="id"><meta charset="utf-8">
+<!-- Kerangka carousel 4:5. Ganti foto, kata, palet, dan font sesuai project; ini titik mulai, bukan gaya jadi. -->
+<style>
+/* @font-face{font-family:Judul;src:url(font/NamaFont.woff2)} */
+:root{--dasar:#22304f;--kertas:#f2f1ec;--aksen:#c8452f;--tepi:72px;--celah:12px;--judul:"Inter Display",Inter,system-ui,sans-serif;--isi:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}body{display:flex;flex-wrap:wrap;gap:40px;background:#888;font-family:var(--isi)}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--dasar);color:#fff}
+.foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:linear-gradient(160deg,#7c8a93,#38424a)}
+.redup{position:absolute;inset:auto 0 0;height:46%;background:linear-gradient(transparent,rgba(10,14,20,.72))}
+h1{position:absolute;left:var(--tepi);right:var(--tepi);bottom:190px;font:600 124px/.98 var(--judul);letter-spacing:-.04em}
+p{font:500 42px/1.22 var(--isi);letter-spacing:-.015em}.ket{position:absolute;left:var(--tepi);right:var(--tepi);bottom:var(--tepi);font-size:30px;line-height:1.4}
+.kisi{position:absolute;inset:var(--tepi) var(--tepi) 236px;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);gap:var(--celah)}.kisi>*{width:100%;height:100%;object-fit:cover;background:linear-gradient(140deg,#8d9aa0,#55616a)}
+.besar{grid-area:1/1/3/3}.terang{background:var(--kertas);color:var(--dasar)}
+</style>
+<section class="slide"><div class="foto"></div><div class="redup"></div><h1 data-teks>Judul pendek,<br>dua baris</h1><p class="ket" data-teks>Satu keterangan yang memang perlu dibaca</p></section>
+<section class="slide terang"><div class="kisi"><div class="besar"></div><div></div><div></div><div></div><div></div><div></div></div><p class="ket" data-teks style="font-size:42px;line-height:1.22">Satu kalimat yang cerita,<br>bukan slogan.</p></section>
+<section class="slide"><div class="foto"></div></section></html>

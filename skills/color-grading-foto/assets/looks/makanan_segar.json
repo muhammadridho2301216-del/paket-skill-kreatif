@@ -1,0 +1,9 @@
+{
+ "nama": "Makanan Segar",
+ "kurva": [[0, 1], [10, 10.5], [25, 27], [50, 54], [75, 79], [90, 92], [100, 98.5]],
+ "dasar": {"Highlights2012": -25, "Shadows2012": 12, "Texture": 10},
+ "hsl": {"Red": [0, 8, 2], "Orange": [0, 8, 4], "Yellow": [-4, 4, 4], "Green": [6, -8, 4], "Blue": [0, -35, 0], "Purple": [0, -40, 0], "Magenta": [0, -20, 0]},
+ "split": {"bayangan": [35, 3], "terang": [45, 4]},
+ "lindungi_kulit": 0.3,
+ "cocok": "makanan, minuman, kafe"
+}

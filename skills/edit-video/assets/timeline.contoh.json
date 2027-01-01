@@ -1,0 +1,11 @@
+{
+ "fps": 25, "lebar": 1920, "tinggi": 1080,
+ "lut": "look.cube",
+ "audio": "mix.wav",
+ "klip": [
+  {"id": "buka",  "src": "klip/A001.mp4", "in": 2.0, "dur": 3.0},
+  {"id": "jalan", "src": "klip/A002.mp4", "in": 5.0, "dur": 1.5, "ev": 0.2, "transisi": {"jenis": "blur", "dur": 0.4}},
+  {"id": "aksi",  "src": "klip/A003.mp4", "in": 1.0, "dur": 1.5, "cepat": 0.5, "transisi": {"jenis": "whip-kiri", "dur": 0.24}}
+ ],
+ "overlay": [ {"src": "overlay/nametag.mov", "mulai": 3.2} ]
+}

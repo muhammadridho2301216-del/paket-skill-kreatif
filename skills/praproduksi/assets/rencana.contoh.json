@@ -1,0 +1,13 @@
+{
+ "judul": "Profil kedai kopi, 60 detik",
+ "tanggal": "Sabtu, 12 Juni",
+ "mulai": "06:00", "selesai": "11:00", "pindah": 20,
+ "info": {"Kumpul": "05:30 di depan kedai", "Kru": ["sutradara", "kamera", "suara"], "Alat": ["2 bodi kamera", "24-70", "85", "clip-on", "tripod", "LED"], "Kalau hujan": "adegan luar pindah ke teras"},
+ "shot": [
+  {"lokasi": "Depan kedai", "adegan": "1", "ukuran": "lebar", "isi": "Pintu dibuka, cahaya pagi masuk", "gerak": "diam", "lensa": "24", "siap": 10, "rekam": 10, "harus": "06:00-06:40"},
+  {"lokasi": "Dalam kedai", "adegan": "2", "ukuran": "sedang", "isi": "Barista menyiapkan mesin", "gerak": "slider pelan", "lensa": "35", "suara": "suara mesin", "siap": 15, "rekam": 10},
+  {"adegan": "2", "ukuran": "sangat dekat", "isi": "Kopi jatuh ke gelas", "gerak": "diam", "lensa": "85", "suara": "tetes kopi", "siap": 5, "rekam": 10, "catatan": "100 fps"},
+  {"jeda": "Istirahat", "menit": 20},
+  {"adegan": "3", "ukuran": "sedang dekat", "isi": "Wawancara pemilik", "gerak": "diam, 2 kamera", "lensa": "50 dan 85", "suara": "clip-on + boom", "siap": 25, "rekam": 30}
+ ]
+}

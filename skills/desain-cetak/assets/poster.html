@@ -1,0 +1,12 @@
+<!doctype html><html lang="id"><meta charset="utf-8">
+<!-- Kerangka poster A3 + bleed 3 mm. Ganti isi, foto, palet, dan struktur sesuai brief; ini titik mulai, bukan gaya jadi. -->
+<style>
+:root{--w:297mm;--h:420mm;--bleed:3mm;--aman:15mm;--dasar:#17324d;--kertas:#f1efe8}
+*{box-sizing:border-box;margin:0}@page{margin:0}
+.lembar{position:relative;width:calc(var(--w) + 2*var(--bleed));height:calc(var(--h) + 2*var(--bleed));overflow:hidden;background:var(--kertas);color:var(--dasar);font-family:Inter,"Helvetica Neue",Arial,sans-serif}
+.foto{position:absolute;inset:0 0 38% 0;width:100%;height:62%;object-fit:cover;background:#8fa3ad}
+.isi{position:absolute;inset:auto calc(var(--bleed) + var(--aman)) calc(var(--bleed) + var(--aman))}
+h1{font-size:33mm;line-height:.95;letter-spacing:-.04em;font-weight:700}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:10mm;margin-top:14mm;font-size:6.4mm;line-height:1.35}
+</style>
+<div class="lembar"><div class="foto"></div><div class="isi"><h1>Judul acara<br>dua baris</h1><div class="info"><div>Sabtu, 12 Juni<br>16.00 sampai 21.00</div><div>Nama tempat<br>Alamat singkat</div></div></div></div></html>

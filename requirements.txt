@@ -1,0 +1,10 @@
+# wajib
+numpy
+scipy
+opencv-python
+pillow>=10.1
+pypdf
+# opsional: hapus objek dengan model LaMa (model .onnx diunduh terpisah)
+# onnxruntime
+# opsional: judul 3D tanpa aplikasi Blender (versi Python harus cocok dengan versi bpy)
+# bpy

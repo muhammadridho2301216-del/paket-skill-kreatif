@@ -1,0 +1,11 @@
+{
+ "nama": "Zaitun Gelap",
+ "kurva": [[0, 1], [6, 4.5], [18, 14], [35, 32], [50, 49], [65, 66], [80, 81], [92, 92], [100, 97]],
+ "dasar": {"Highlights2012": -25, "Clarity2012": 8, "Texture": 8},
+ "hsl": {"Yellow": [10, -32, -10], "Green": [-35, -35, -20], "Aqua": [0, -45, -10], "Blue": [0, -60, -14]},
+ "split": {"bayangan": [80, 8], "terang": [60, 3]},
+ "vignette": -18,
+ "grain": 8,
+ "lindungi_kulit": 0.8,
+ "cocok": "wisuda, outdoor banyak pohon"
+}

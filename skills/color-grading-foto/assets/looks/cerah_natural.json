@@ -1,0 +1,9 @@
+{
+ "nama": "Cerah Natural",
+ "kurva": [[0, 0], [10, 11], [25, 28], [50, 55], [75, 79], [90, 92], [100, 99]],
+ "dasar": {"Highlights2012": -30, "Shadows2012": 15},
+ "hsl": {"Green": [0, -12, 4], "Blue": [0, -10, 0]},
+ "split": {"bayangan": [0, 0], "terang": [45, 2]},
+ "lindungi_kulit": 0.8,
+ "cocok": "produk, lifestyle, foto lembut"
+}

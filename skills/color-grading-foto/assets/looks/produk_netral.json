@@ -1,0 +1,9 @@
+{
+ "nama": "Produk Netral",
+ "kurva": [[0, 0], [10, 9], [25, 24.5], [50, 52], [75, 78], [90, 92.5], [100, 100]],
+ "dasar": {"Clarity2012": 5, "Texture": 8},
+ "hsl": {},
+ "split": {"bayangan": [0, 0], "terang": [0, 0]},
+ "lindungi_kulit": 1,
+ "cocok": "katalog, e-commerce, warna barang harus akurat"
+}
